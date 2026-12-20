@@ -3,22 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Curso em Vídeo</title>
+    <meta name="description" content="Cursos gratuitos de HTML, CSS e JavaScript">
+    <title>Estudo Web</title>
+    <link rel="stylesheet" href="estilos/style.css">
 </head>
 <body>
+    <header class="site-header">
+        <a class="logo" href="#inicio" aria-label="Ir para o início">Estudo<span>Web</span></a>
+        <nav aria-label="Navegação principal">
+            <a href="#cursos">Cursos</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+        <button class="theme-button" id="themeButton" type="button" aria-label="Ativar tema escuro">
+            Tema: claro
+        </button>
+    </header>
+
     <main>
-        <head>
-            <h1>Cursos Grátis</h1>
-        </head>
-        <article>
-            <h2> Curso de HTML com CSS3</h2>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates tempora laborum similique mollitia fugiat, culpa harum totam perferendis recusandae soluta inventore, nemo quam quis! Rerum non nesciunt maxime dolore voluptatibus.</p>
-        </article>
-        <article>
-            <h2>Curso de JAVASCRIPT</h2>
-            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Voluptatem natus, perspiciatis ad distinctio iste laborum minima inventore debitis velit cum odio recusandae reprehenderit itaque ea accusantium ipsam assumenda quibusdam accusamus.</p>
-        </article>
+        <section class="hero" id="inicio">
+            <p class="eyebrow">Aprenda desenvolvimento web</p>
+            <h1>Construa seus primeiros projetos para a internet.</h1>
+            <p>Conteúdo simples e prático para começar do zero e evoluir no seu ritmo.</p>
+            <a class="primary-button" href="#cursos">Ver cursos</a>
+        </section>
+
+        <section class="courses" id="cursos">
+            <div class="section-heading">
+                <h2>Nossos cursos</h2>
+                <p>Escolha um curso para ver mais detalhes.</p>
+            </div>
+
+            <div class="course-grid">
+                <article class="course-card" data-course="HTML & CSS">
+                    <span class="course-number">01</span>
+                    <h3>HTML &amp; CSS</h3>
+                    <p>Aprenda a estruturar páginas e criar layouts responsivos.</p>
+                    <button class="details-button" type="button" aria-expanded="false">Ver detalhes</button>
+                    <div class="course-details" hidden>
+                        <p>Inclui tags semânticas, seleção de elementos, Flexbox e Grid.</p>
+                    </div>
+                </article>
+
+                <article class="course-card" data-course="JavaScript">
+                    <span class="course-number">02</span>
+                    <h3>JavaScript</h3>
+                    <p>Adicione comportamento e interatividade às suas páginas.</p>
+                    <button class="details-button" type="button" aria-expanded="false">Ver detalhes</button>
+                    <div class="course-details" hidden>
+                        <p>Inclui variáveis, funções, eventos, arrays e objetos.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="about" id="sobre">
+            <h2>Comece hoje</h2>
+            <p>Escolha um curso, pratique os exemplos e compartilhe seu progresso.</p>
+        </section>
     </main>
-    
+
+    <footer>
+        <p>&copy; <span id="year"></span> EstudoWeb</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
